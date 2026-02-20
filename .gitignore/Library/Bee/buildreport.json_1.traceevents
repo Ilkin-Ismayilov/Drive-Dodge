@@ -1,0 +1,520 @@
+{ "pid": 0, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "BeeDriver" } },
+{ "pid": 0, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-2" } },
+{ "pid": 0, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 0, "tid": 1, "ts": 1771601432683492, "dur": 36475154, "ph": "X", "name": "Build ScriptAssemblies", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601432685834, "dur": 37331, "ph": "X", "name": "WriteBuildProgramData", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601432723564, "dur": 62514, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601432786124, "dur": 1881725, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601434667851, "dur": 34480412, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601469148342, "dur": 10303, "ph": "X", "name": "Finish", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601501235015, "dur": 5723761, "ph": "X", "name": "Build Player", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601501235334, "dur": 15858, "ph": "X", "name": "WriteBuildProgramData", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601501251196, "dur": 47351, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601501298549, "dur": 1269205, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601502567757, "dur": 4376359, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601506944118, "dur": 14656, "ph": "X", "name": "Finish", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601506959452, "dur": 44, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "netcorerun.dll" } },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
+{ "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 35942, "tid": 1, "ts": 1771601502271465, "dur": 263849, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1771601502272732, "dur": 68163, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1771601502507856, "dur": 7780, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1771601502515641, "dur": 19653, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1771601502517772, "dur": 16509, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1771601502544898, "dur": 2441, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1771601502543081, "dur": 4298, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601506959679, "dur": 355, "ph": "X", "name": "buildprogram0.traceevents", "args": {} },
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1771601502643632, "dur":2023, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601502645671, "dur":73, "ph":"X", "name": "Tundra",  "args": { "detail":"RemoveStaleOutputs" }}
+,{ "pid":12345, "tid":0, "ts":1771601502645761, "dur":25, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1771601502645789, "dur":242, "ph":"X", "name": "Tundra",  "args": { "detail":"BuildQueueInit" }}
+,{ "pid":12345, "tid":0, "ts":1771601502646055, "dur":1045, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601502647100, "dur":2, "ph":"X", "name": "SortWorkingStack",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908523, "dur":271, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908794, "dur":27, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908821, "dur":68, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908889, "dur":15, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908904, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908909, "dur":13, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908922, "dur":4, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908926, "dur":15, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908941, "dur":0, "ph":"X", "name": "SharedResourceDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908961, "dur":3, "ph":"X", "name": "BuildQueueDestroyTail",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506908969, "dur":2655, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1771601502647101, "dur":3, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502647104, "dur":7344, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502654473, "dur":1, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":1, "ts":1771601502654481, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502656103, "dur":618, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":1, "ts":1771601502656726, "dur":110, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/app.info" }}
+,{ "pid":12345, "tid":1, "ts":1771601502656840, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502657198, "dur":3586, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/app.info" }}
+,{ "pid":12345, "tid":1, "ts":1771601502660787, "dur":154, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1771601502660944, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502661203, "dur":18757, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1771601502680011, "dur":129, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":1, "ts":1771601502680143, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502680154, "dur":1899, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":1, "ts":1771601502682131, "dur":157, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1771601502682292, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502683214, "dur":1629, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1771601502684903, "dur":55215, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1771601502740124, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502740137, "dur":1476, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1771601502741675, "dur":22959, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1771601502764640, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502764651, "dur":1458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1771601502766167, "dur":147, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":1, "ts":1771601502766318, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502766327, "dur":4924, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":1, "ts":1771601502771315, "dur":116949, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502888268, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502888365, "dur":5250, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502893675, "dur":7341, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502901020, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502901565, "dur":3319, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502904952, "dur":6957, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502911915, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502912069, "dur":4907, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502917039, "dur":6794, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502923839, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502923848, "dur":3902, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502927802, "dur":6491, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502934300, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502934311, "dur":4049, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502938410, "dur":6858, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502945274, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502945284, "dur":1341, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502946694, "dur":7433, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502954134, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502954145, "dur":1427, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502955633, "dur":6528, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502962168, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601502962178, "dur":21443, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601502983675, "dur":24357, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503008038, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503008048, "dur":1492, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503009591, "dur":6664, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503016261, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503016271, "dur":2725, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503019047, "dur":9918, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503028970, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503028980, "dur":1220, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503030251, "dur":7588, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503037845, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503037855, "dur":1456, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503039363, "dur":5880, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503045250, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503045263, "dur":1237, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503046549, "dur":6978, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503053579, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503053591, "dur":2024, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503055905, "dur":6224, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503062135, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503062146, "dur":2626, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503064824, "dur":6756, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503071586, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503071596, "dur":1732, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503073392, "dur":7592, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503080991, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503081006, "dur":1320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503082374, "dur":6968, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503089349, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503089359, "dur":1552, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503090972, "dur":6520, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503097499, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503097512, "dur":2239, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503099818, "dur":6681, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503106505, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503106517, "dur":2102, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503108676, "dur":6462, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503115151, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503115161, "dur":2090, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503117304, "dur":7767, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503125077, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503125088, "dur":1665, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503126811, "dur":6525, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503133345, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503133358, "dur":1706, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503135113, "dur":7254, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503142373, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503142384, "dur":1369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503143807, "dur":6272, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503150085, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503150096, "dur":1487, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503151630, "dur":7665, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503159328, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503159340, "dur":1228, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503160636, "dur":23671, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503184313, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503184324, "dur":5841, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503190216, "dur":6759, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503196983, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503196994, "dur":1623, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503198668, "dur":6333, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503205007, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503205017, "dur":1705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503206781, "dur":33642, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503240429, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503240440, "dur":8647, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503249140, "dur":172442, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503421589, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503421600, "dur":1736, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503423390, "dur":143994, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503567390, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503567401, "dur":1456, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503568914, "dur":2027, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503570977, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503570990, "dur":1458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503572497, "dur":149610, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Telemetry.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503722113, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503722124, "dur":1443, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Telemetry.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503723618, "dur":1490, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503725114, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503725125, "dur":1442, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503726617, "dur":138904, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503865528, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503865539, "dur":3080, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503868674, "dur":2451, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Device.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503871132, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503871143, "dur":1324, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Device.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503872520, "dur":98388, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503970941, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601503970952, "dur":1691, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601503972696, "dur":583883, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601504556585, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601504556596, "dur":2762, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601504559415, "dur":195129, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601504754550, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601504754561, "dur":9202, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601504763860, "dur":203209, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601504967075, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601504967085, "dur":1860, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601504969005, "dur":236767, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601505205778, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601505205788, "dur":1398, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601505207238, "dur":447971, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601505655215, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601505655224, "dur":3175, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601505658454, "dur":306659, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601505965146, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601505965157, "dur":1495, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601505966700, "dur":937871, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601506904577, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1771601506904742, "dur":3682, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":1, "ts":1771601506908483, "dur":1, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":1, "ts":1771601506908486, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502647105, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502647105, "dur":7383, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502654489, "dur":52597, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1771601502707093, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502707121, "dur":1888, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1771601502709075, "dur":164, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1771601502709243, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502709253, "dur":1827, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1771601502711147, "dur":158, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1771601502711309, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502712086, "dur":1749, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1771601502713898, "dur":23606, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1771601502737510, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502737629, "dur":1253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1771601502738945, "dur":154, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":2, "ts":1771601502739103, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502739150, "dur":29944, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":2, "ts":1771601502769328, "dur":168, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":2, "ts":1771601502769503, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601502769513, "dur":3735, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":2, "ts":1771601502773316, "dur":1582927, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601504356249, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601504356259, "dur":61403, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601504417715, "dur":795143, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601505212868, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601505212879, "dur":2252, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601505215188, "dur":352379, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601505567574, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601505567585, "dur":4911, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601505572544, "dur":443185, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601506015735, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601506015746, "dur":1480, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601506017281, "dur":573947, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601506591234, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1771601506591244, "dur":1411, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":2, "ts":1771601506592703, "dur":315803, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502647114, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502647114, "dur":7367, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502654484, "dur":171, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1771601502654662, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502658461, "dur":21446, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1771601502679972, "dur":21791, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1771601502701769, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502701780, "dur":1847, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1771601502703684, "dur":169, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1771601502703858, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502703968, "dur":1588, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1771601502705623, "dur":56603, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1771601502762233, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502762245, "dur":1745, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1771601502764047, "dur":152, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1771601502764204, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502764216, "dur":6310, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1771601502770604, "dur":7662, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502778272, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502778729, "dur":1645, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502780430, "dur":29056, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1771601502809493, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502809502, "dur":81318, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1771601502890885, "dur":197, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":3, "ts":1771601502891090, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502895288, "dur":18161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":3, "ts":1771601502913505, "dur":7387, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502920898, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502920910, "dur":1335, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502922300, "dur":6415, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502928721, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502928732, "dur":1382, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502930165, "dur":6384, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502936555, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502936568, "dur":2874, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502939497, "dur":6768, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502946268, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502946279, "dur":1680, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502948015, "dur":7257, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502955278, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502955289, "dur":5771, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502961113, "dur":6808, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502967927, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502967937, "dur":1509, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502969509, "dur":28527, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601502998042, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601502998053, "dur":6528, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503004633, "dur":11779, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503016416, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503016424, "dur":5227, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503021700, "dur":6735, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503028442, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503028484, "dur":1467, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503030004, "dur":6859, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503036869, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503036881, "dur":1554, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503038494, "dur":6577, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503045077, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503045088, "dur":1494, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503046630, "dur":7717, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503054353, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503054364, "dur":1403, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503055819, "dur":6311, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503062135, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503062146, "dur":1720, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503063915, "dur":6694, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503070643, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503070655, "dur":1510, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503072219, "dur":6162, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503078387, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503078397, "dur":1493, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503079939, "dur":8365, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503088311, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503088321, "dur":1588, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503089964, "dur":7883, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503097855, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503097868, "dur":2010, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503099932, "dur":7002, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503106943, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503106955, "dur":2145, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503109150, "dur":5987, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503115150, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503115161, "dur":1949, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503117161, "dur":8439, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503125606, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503125617, "dur":1686, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503127356, "dur":6696, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503134061, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503134072, "dur":2861, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503137015, "dur":6270, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503143291, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503143301, "dur":1170, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503144523, "dur":6852, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503151384, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503151397, "dur":3833, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503155284, "dur":5963, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503161253, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503161264, "dur":12551, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503173875, "dur":6354, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503180234, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503180254, "dur":1321, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503181629, "dur":6436, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503188071, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503188082, "dur":1998, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503190131, "dur":6416, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503196553, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503196564, "dur":1767, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503198382, "dur":6625, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503205011, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503205019, "dur":1775, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503206843, "dur":24020, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503230869, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503230880, "dur":1350, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503232276, "dur":7025, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503239307, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503239317, "dur":1565, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503240932, "dur":6456, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503247394, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503247405, "dur":1807, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503249262, "dur":206050, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503455318, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503455328, "dur":1808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503457197, "dur":189546, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503646750, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503646760, "dur":1574, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503648389, "dur":2034, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503650429, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503650441, "dur":1469, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503651965, "dur":120782, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Registration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503772753, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503772764, "dur":1251, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Registration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503774064, "dur":39255, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Environments.Internal.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503813351, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503813363, "dur":1412, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Environments.Internal.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503814832, "dur":1546, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503816384, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503816395, "dur":1212, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503817659, "dur":84692, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503902357, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503902368, "dur":22485, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503924908, "dur":1579, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503926493, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601503926503, "dur":1378, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601503927933, "dur":317961, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601504245901, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601504245911, "dur":1419, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601504247382, "dur":614532, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601504861920, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601504861931, "dur":1551, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601504863535, "dur":150125, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505013666, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601505013679, "dur":1423, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505015159, "dur":94204, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505109368, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601505109380, "dur":1365, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505110807, "dur":464494, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505575308, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601505575319, "dur":1512, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505576885, "dur":325182, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505902074, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601505902084, "dur":3696, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601505905834, "dur":524376, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601506430216, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1771601506430227, "dur":1637, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":3, "ts":1771601506431921, "dur":476583, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502647129, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502647129, "dur":7343, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502654476, "dur":130185, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":4, "ts":1771601502784667, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502785219, "dur":3119, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":4, "ts":1771601502788398, "dur":63567, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge.exe" }}
+,{ "pid":12345, "tid":4, "ts":1771601502851971, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502851981, "dur":42477, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge.exe" }}
+,{ "pid":12345, "tid":4, "ts":1771601502894508, "dur":6466, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502900980, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502901543, "dur":3358, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502904952, "dur":6956, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502911915, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502912072, "dur":4897, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502917020, "dur":9076, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502926102, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502926114, "dur":2101, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502928271, "dur":6260, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502934536, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502934545, "dur":4566, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502939163, "dur":7079, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502946249, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502946261, "dur":1834, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502948152, "dur":7176, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502955335, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502955346, "dur":6291, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502961692, "dur":7161, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502968860, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601502968965, "dur":2462, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601502971483, "dur":335212, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601503306701, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601503306746, "dur":11262, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601503318060, "dur":185917, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601503503983, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601503503993, "dur":1549, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601503505594, "dur":503587, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601504009186, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601504009197, "dur":112327, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601504121579, "dur":191984, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601504313569, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601504313587, "dur":1451, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601504315098, "dur":1284759, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601505599862, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601505599873, "dur":1554, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601505601475, "dur":305563, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601505907045, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601505907056, "dur":1296, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601505908397, "dur":120702, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601506029106, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506029116, "dur":1338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601506030510, "dur":106967, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601506137482, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506137492, "dur":1329, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1771601506138868, "dur":170, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/StreamingAssets/UnityServicesProjectConfiguration.json" }}
+,{ "pid":12345, "tid":4, "ts":1771601506139042, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506139727, "dur":1453, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/StreamingAssets/UnityServicesProjectConfiguration.json" }}
+,{ "pid":12345, "tid":4, "ts":1771601506141230, "dur":42, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":4, "ts":1771601506141276, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506141328, "dur":1314, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":4, "ts":1771601506142691, "dur":45, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506142739, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506142776, "dur":4932, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506147758, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506147805, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506147813, "dur":1268, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506149129, "dur":46, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":4, "ts":1771601506149178, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506149185, "dur":2938, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":4, "ts":1771601506152171, "dur":41, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506152215, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506152223, "dur":2814, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506155088, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506155134, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506155142, "dur":1801, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506156987, "dur":157, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":4, "ts":1771601506157148, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506157157, "dur":1040, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":4, "ts":1771601506158241, "dur":43008, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":4, "ts":1771601506201255, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506201264, "dur":2142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":4, "ts":1771601506203496, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506203562, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506203572, "dur":1488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506205112, "dur":48, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/resources.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506205163, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506205171, "dur":1158, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/resources.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506206380, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level1.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506206436, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506206444, "dur":1179, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level1.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506207673, "dur":40, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level1" }}
+,{ "pid":12345, "tid":4, "ts":1771601506207716, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506207723, "dur":1468, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level1" }}
+,{ "pid":12345, "tid":4, "ts":1771601506209242, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level0.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506209299, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506209307, "dur":1253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level0.resS" }}
+,{ "pid":12345, "tid":4, "ts":1771601506210607, "dur":44, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level0" }}
+,{ "pid":12345, "tid":4, "ts":1771601506210654, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506210662, "dur":1075, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/level0" }}
+,{ "pid":12345, "tid":4, "ts":1771601506211787, "dur":44, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506211835, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506211843, "dur":1293, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":4, "ts":1771601506213185, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":4, "ts":1771601506213231, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506213239, "dur":1161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":4, "ts":1771601506214450, "dur":171, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/boot.config" }}
+,{ "pid":12345, "tid":4, "ts":1771601506214627, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1771601506214638, "dur":1476, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/ILKIN/Desktop/Drive n Dodge(Build)/Drive 'n Dodge_Data/boot.config" }}
+,{ "pid":12345, "tid":4, "ts":1771601506216163, "dur":692358, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1771601506914168, "dur":3136, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 0, "tid": 1, "ts": 1771601506960128, "dur": 1195, "ph": "X", "name": "backend_profiler1.traceevents", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1771601506959437, "dur": 1931, "ph": "X", "name": "Write chrome-trace events", "args": {} },
