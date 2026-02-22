@@ -1,4 +1,4 @@
-# Drive-n-Dodge
+# Drive 'n Dodge
 Arcade-style driving game.
 This is a solo project. 
 The player controls a car, avoids obstacles, collects coins, and tries to reach the finish line. 
