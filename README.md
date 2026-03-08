@@ -3,13 +3,15 @@
 Arcade-style driving game.
 This is a solo project. 
 
+The player controls a car, avoids obstacles, collects coins, and tries to reach the finish line.
+
 ## Play the Game
 You can play the game directly in your browser on itch.io:
 https://itchmayilov.itch.io/drive-n-dodge
 
 The game is also available for download on Windows and Linux.
 
-The player controls a car, avoids obstacles, collects coins, and tries to reach the finish line. 
+ 
 ## Core Gameplay Mechanics 
 - Constant forward movement 
 - Lateral movement 
